@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b12">
+<meta name="description" content="K-VERSE — Kaizen's personal digital universe">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>K-VERSE HQ</title>
+<style>
+:root{color-scheme:dark;--bg:#090b12;--panel:#111522;--panel2:#171d2d;--line:#293149;--muted:#9aa5bd;--text:#f3f5fb;--accent:#b7c7ff;--gold:#d6b978}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#222b48 0,transparent 45%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1050px;margin:auto;padding:22px 16px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:45px;height:45px;border:1px solid #7180a8;border-radius:14px;display:grid;place-items:center;color:var(--accent);font-weight:900;font-size:22px;box-shadow:0 0 25px #849cff22}
+.eyebrow{font-size:11px;letter-spacing:.22em;color:var(--muted)}h1{font-size:22px;letter-spacing:.14em;margin:0}.sub{color:var(--muted);font-size:13px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:var(--gold);font-size:12px}
+.hero{padding:24px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(135deg,#171e30,#0e121d 70%);margin-bottom:18px}
+.hero h2{font-size:clamp(26px,6vw,42px);line-height:1.08;margin:8px 0 10px;letter-spacing:-.04em}.hero p{color:var(--muted);max-width:580px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.tile,.panel{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:17px}
+.tile{min-height:118px;text-align:left;color:inherit;cursor:pointer;transition:.15s}.tile:active{transform:scale(.985)}.tile:hover{border-color:#7180a8}
+.tile .symbol{font-size:22px}.tile h3{margin:8px 0 2px;font-size:16px}.tile p{margin:0;color:var(--muted);font-size:12px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}.section-head h2{font-size:17px;margin:0}
+.panel{margin-top:12px}.panel h3{margin:0 0 12px;font-size:16px}
+input,textarea{width:100%;background:#0b0f19;border:1px solid var(--line);border-radius:11px;color:var(--text);padding:12px;font:inherit;outline:none}
+textarea{min-height:100px;resize:vertical}input:focus,textarea:focus{border-color:#8295d1}
+button.action{border:1px solid #6576a6;background:#1d2943;color:#fff;padding:10px 14px;border-radius:11px;font-weight:650;cursor:pointer;margin-top:9px}
+.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}.item{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item small{color:var(--muted)}
+.nav{display:flex;gap:8px;overflow:auto;padding:3px 0 10px}.nav button{white-space:nowrap;background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 12px}.nav button.active{background:#202a43;color:white;border-color:#7180a8}
+.view{display:none}.view.active{display:block}.note{font-size:12px;color:var(--muted);margin-top:10px}
+footer{text-align:center;color:#66718a;font-size:11px;padding-top:25px;letter-spacing:.1em}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:34px}.wrap{padding-top:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="mark">KΛ</div><div><div class="eyebrow">PERSONAL DIGITAL UNIVERSE</div><h1>K-VERSE</h1></div></div>
+ <div class="pill">FREE EDITION</div>
+</header>
+<section class="hero">
+ <div class="eyebrow">COMMAND CENTER / 001</div>
+ <h2>Build your own<br><span style="color:var(--accent)">universe.</span></h2>
+ <p>Your space for ideas, gaming, AI experiments and creator projects. Everything saved here stays on this device.</p>
+</section>
+<nav class="nav" aria-label="Main navigation">
+ <button class="active" data-view="hq">HQ</button><button data-view="create">Create</button><button data-view="gaming">Gaming</button><button data-view="ai">AI Lab</button><button data-view="creator">Creator</button><button data-view="mind">Mindspace</button>
+</nav>
+<section id="hq" class="view active">
+ <div class="section-head"><h2>Choose a division</h2><span class="sub">K-VERSE SYSTEM</span></div>
+ <div class="grid">
+  <button class="tile" data-jump="create"><div class="symbol">✦</div><h3>CREATE</h3><p>Designs, concepts and ideas</p></button>
+  <button class="tile" data-jump="gaming"><div class="symbol">⌁</div><h3>GAMING</h3><p>Games, tactics and progress</p></button>
+  <button class="tile" data-jump="ai"><div class="symbol">◈</div><h3>AI LAB</h3><p>Prompts and experiments</p></button>
+  <button class="tile" data-jump="creator"><div class="symbol">▷</div><h3>CREATOR</h3><p>Videos and channel planning</p></button>
+  <button class="tile" data-jump="mind"><div class="symbol">⌘</div><h3>MINDSPACE</h3><p>Notes, plans and focus</p></button>
+ </div>
+ <div class="panel"><h3>Project tracker</h3><div class="row"><input id="projectInput" placeholder="Add a project or goal"><button class="action" id="addProject">Add</button></div><div id="projectList"></div><div class="note">Projects are stored locally in this browser.</div></div>
+</section>
+<section id="create" class="view"><div class="panel"><h3>CREATE / Idea pad</h3><textarea data-save="createNote" placeholder="Sketch an idea in words..."></textarea></div></section>
+<section id="gaming" class="view"><div class="panel"><h3>GAMING / Strategy pad</h3><textarea data-save="gamingNote" placeholder="Game plans, loadouts, goals..."></textarea></div></section>
+<section id="ai" class="view"><div class="panel"><h3>AI LAB / Prompt builder</h3><input id="promptTopic" placeholder="What do you want the AI to create?"><textarea id="promptDetails" placeholder="Add details, style, format or constraints..."></textarea><button class="action" id="makePrompt">Build prompt</button><textarea id="promptOutput" placeholder="Your prompt will appear here..." readonly></textarea><button class="action" id="copyPrompt">Copy prompt</button><p class="note">This tool prepares prompts; it does not run an AI model. Use a free AI service separately if available.</p></div></section>
+<section id="creator" class="view"><div class="panel"><h3>CREATOR / Content planner</h3><textarea data-save="creatorNote" placeholder="Video ideas, hooks, captions, upload plans..."></textarea></div></section>
+<section id="mind" class="view"><div class="panel"><h3>MINDSPACE / Personal notes</h3><textarea data-save="mindNote" placeholder="Keep your thoughts and plans here..."></textarea><p class="note">Avoid storing passwords or sensitive personal information.</p></div></section>
+<footer>K-VERSE • BUILT FOR KAIZEN • LOCAL-FIRST</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), $$=s=>document.querySelectorAll(s);
+function show(id){$$('.view').forEach(v=>v.classList.toggle('active',v.id===id));$$('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===id));}
+$$('[data-view]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
+$$('[data-jump]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.jump)));
+const get=k=>localStorage.getItem('kverse:'+k)||'';
+const set=(k,v)=>localStorage.setItem('kverse:'+k,v);
+$$('[data-save]').forEach(t=>{t.value=get(t.dataset.save);t.addEventListener('input',()=>set(t.dataset.save,t.value));});
+let projects=JSON.parse(get('projects')||'[]');
+function renderProjects(){const list=$('#projectList');list.innerHTML='';projects.forEach((p,i)=>{const d=document.createElement('div');d.className='item';const span=document.createElement('span');span.textContent=p;const btn=document.createElement('button');btn.className='action';btn.textContent='Done';btn.style.margin=0;btn.onclick=()=>{projects.splice(i,1);saveProjects()};d.append(span,btn);list.append(d)});if(!projects.length)list.innerHTML='<small class="sub">No projects yet. Add your first one above.</small>'}
+function saveProjects(){set('projects',JSON.stringify(projects));renderProjects()}
+$('#addProject').onclick=()=>{const v=$('#projectInput').value.trim();if(v){projects.push(v);$('#projectInput').value='';saveProjects()}};
+$('#makePrompt').onclick=()=>{$('#promptOutput').value='Create: '+$('#promptTopic').value.trim()+'\n\nDetails and requirements:\n'+$('#promptDetails').value.trim()+'\n\nDeliver a clear, polished result. Do not invent missing facts.'};
+$('#copyPrompt').onclick=async()=>{const v=$('#promptOutput').value;if(v){try{await navigator.clipboard.writeText(v);$('#copyPrompt').textContent='Copied!';setTimeout(()=>$('#copyPrompt').textContent='Copy prompt',1200)}catch(e){$('#promptOutput').select()}}};
+renderProjects();
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+</script>
+</body></html>
